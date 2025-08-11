@@ -1,0 +1,7 @@
+{
+    "builds": [
+        { "src": "public/build/**/*", "use": "@vercel/static" },
+        { "src": "public/index.php", "use": "@vercel/php" }
+    ],
+    "routes": [{ "src": "/(.*)", "dest": "/public/index.php" }]
+}
