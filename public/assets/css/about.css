@@ -1,0 +1,125 @@
+Styles for About Us page
+.about-container {
+    padding: 4rem 1rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.about-breadcrumb .breadcrumb {
+    background: transparent;
+    padding: 0;
+    margin-bottom: 2rem;
+    font-size: 0.9rem;
+}
+.about-title {
+    color: #f7941e;
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+}
+.about-content {
+    color: #333;
+    font-size: 1rem;
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+}
+
+/* Section Pengalaman */
+.about-experience {
+    padding: 6rem 1rem;
+    background: #fff;
+}
+.exp-content {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.exp-left {
+    position: relative;
+    flex: 1 1 320px;
+}
+.exp-image {
+    width: 100%;
+    border-radius: 1rem;
+    object-fit: cover;
+}
+.exp-card {
+    position: absolute;
+    background: #fff;
+    padding: 1.5rem 2rem;
+    border-radius: 0.75rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    text-align: center;
+}
+.customers {
+    top: 5%;
+    left: 3%;
+}
+.projects {
+    bottom: 2%;
+    right: 5%;
+}
+.exp-number1 {
+    display: block;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #6a1b9a; /* ungu */
+}
+.exp-number2 {
+    display: block;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #f7941e; /* ungu */
+}
+.exp-label {
+    display: block;
+    margin-top: 0.5rem;
+    font-size: 1rem;
+    color: #555;
+}
+
+.exp-right {
+    flex: 1 1 400px;
+}
+.exp-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #f7941e;
+    margin-bottom: 2rem;
+}
+.exp-bar {
+    margin-bottom: 1.5rem;
+}
+.exp-bar span {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+.bar-bg {
+    background: #eee;
+    border-radius: 8px;
+    overflow: hidden;
+    height: 12px;
+}
+.bar-fill {
+    background: #6a1b9a; /* ungu */
+    height: 100%;
+    line-height: 12px;
+    color: #fff;
+    font-size: 0.75rem;
+    text-align: right;
+    padding-right: 0.5rem;
+    white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+    .exp-content {
+        flex-direction: column;
+    }
+    .exp-card {
+        position: relative;
+        margin: 1rem auto;
+    }
+}

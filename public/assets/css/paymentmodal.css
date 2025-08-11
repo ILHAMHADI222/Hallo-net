@@ -1,0 +1,240 @@
+/* overlay */
+.modal {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+}
+.modal.hidden {
+    display: none;
+}
+.modal-backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+}
+
+/* box */
+.modal-content {
+    position: relative;
+    background: #fff;
+    border-radius: 8px;
+    width: 90%;
+    max-width: 480px;
+    padding: 1.5rem;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+/* close button */
+.modal-close {
+    position: absolute;
+    top: 0.75rem;
+    right: 0.75rem;
+    background: none;
+    border: none;
+    font-size: 1.25rem;
+    cursor: pointer;
+}
+
+/* title */
+.modal-content h3 {
+    margin: 0 0 1rem;
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+/* setiap blok pembayaran */
+.method-group {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.75rem 0;
+    cursor: pointer;
+}
+.method-group .method-info {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.method-group h4 {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+/* container logo bergaris */
+.method-logos {
+    display: flex;
+    gap: 0.5rem;
+}
+.method-logos img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    border: 1px solid #e2e8f0;
+    border-radius: 4px;
+    padding: 0.25rem;
+    background: #fff;
+}
+
+/* panah di kanan */
+.arrow {
+    font-size: 1.25rem;
+    color: #a0aec0;
+}
+
+/* garis horizontal pemisah */
+.divider-horizontal {
+    height: 1px;
+    background: #e2e8f0;
+    margin: 0.5rem 0;
+    border: none;
+}
+
+/* tombol lebar penuh */
+.btn-green.fullwidth {
+    display: block;
+    width: 100%;
+    margin-top: 1.25rem;
+    padding: 0.75rem 0;
+    font-size: 1rem;
+    text-align: center;
+}
+
+/* hover effect */
+.method-group:hover .method-logos img {
+    border-color: #cbd5e1;
+}
+.method-group:hover h4 {
+    color: #1a202c;
+}
+/* Container method-group */
+.method-group {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: border-color 0.2s, background-color 0.2s;
+    margin-bottom: 0.5rem;
+}
+
+/* Divider horizontal */
+.divider-horizontal {
+    height: 1px;
+    background: #eee;
+    margin: 0.5rem 0;
+}
+
+/* Wrapper tiap metode */
+.method-group {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: border-color 0.2s, background-color 0.2s;
+    margin-bottom: 0.5rem;
+}
+
+/* Garis pemisah */
+.divider-horizontal {
+    height: 1px;
+    background: #eee;
+    margin: 0.5rem 0;
+}
+
+/* Container info & arrow */
+.method-info {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.arrow {
+    font-size: 1.5rem;
+    color: #ccc;
+    transition: color 0.2s;
+}
+
+/* Logo styling */
+.method-logos img {
+    width: 40px;
+    height: 40px;
+    margin-right: 0.5rem;
+    border: 1px solid #eee;
+    border-radius: 4px;
+    padding: 4px;
+    background: #fff;
+    transition: border-color 0.2s;
+}
+
+/* Hover state */
+.method-group:hover {
+    border-color: #00c851;
+    background-color: #f2f9f2;
+}
+
+/* Selected state */
+.method-group.selected {
+    border-color: #00c851;
+    background-color: #e6f7e6;
+}
+
+.method-group.selected .arrow {
+    color: #00c851;
+}
+
+/* Full-width button */
+.btn-green.fullwidth {
+    width: 100%;
+    margin-top: 1rem;
+}
+.method-logos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 8px;
+}
+.method-logos img {
+    height: 32px;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 6px;
+    background: #fff;
+    cursor: pointer;
+}
+.method-logos img.selected {
+    outline: 2px solid #ff9800;
+    border-color: #ff9800;
+}
+.method-group {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 8px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.method-group.selected {
+    background: #fff7ed;
+    border: 1px solid #ffedd5;
+}
+.divider-horizontal {
+    height: 1px;
+    background: #eee;
+    margin: 10px 0;
+}
+.modal.hidden {
+    display: none;
+}
+.btn-green.fullwidth {
+    width: 100%;
+}
